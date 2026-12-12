@@ -1,0 +1,10 @@
+{
+  "name": "Английский — по шагам",
+  "short_name": "Английский",
+  "description": "Спокойное изучение английского с нуля.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#365fca",
+  "icons": [{ "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

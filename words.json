@@ -1,0 +1,22 @@
+[
+  {"id":"hello","en":"Hello","ru":"привет","hint":"хэлоу","group":"basics","stage":1,"example":"Hello!","audio":null},
+  {"id":"goodbye","en":"Goodbye","ru":"до свидания","hint":"гудбай","group":"basics","stage":1,"example":"Goodbye!","audio":null},
+  {"id":"please","en":"Please","ru":"пожалуйста","hint":"плиз","group":"basics","stage":1,"example":"Please, help me.","audio":null},
+  {"id":"thank-you","en":"Thank you","ru":"спасибо","hint":"сэнк ю","group":"basics","stage":1,"example":"Thank you!","audio":null},
+  {"id":"sorry","en":"Sorry","ru":"извините","hint":"сори","group":"basics","stage":1,"example":"Sorry.","audio":null},
+  {"id":"yes","en":"Yes","ru":"да","hint":"йэс","group":"basics","stage":1,"example":"Yes, please.","audio":null},
+  {"id":"no","en":"No","ru":"нет","hint":"ноу","group":"basics","stage":1,"example":"No, thank you.","audio":null},
+  {"id":"ok","en":"OK","ru":"хорошо","hint":"оукэй","group":"basics","stage":1,"example":"OK.","audio":null},
+  {"id":"i","en":"I","ru":"я","hint":"ай","group":"pronouns","stage":1,"example":"I am here.","audio":null},
+  {"id":"you","en":"You","ru":"ты, вы","hint":"ю","group":"pronouns","stage":1,"example":"You are here.","audio":null},
+  {"id":"want","en":"Want","ru":"хотеть","hint":"уонт","group":"verbs","stage":1,"example":"I want water.","audio":null},
+  {"id":"have","en":"Have","ru":"иметь","hint":"хэв","group":"verbs","stage":1,"example":"I have a book.","audio":null},
+  {"id":"go","en":"Go","ru":"идти","hint":"гоу","group":"verbs","stage":1,"example":"Go home.","audio":null},
+  {"id":"one","en":"One","ru":"один","hint":"уан","group":"numbers","stage":1,"example":"One book.","audio":null},
+  {"id":"two","en":"Two","ru":"два","hint":"ту","group":"numbers","stage":1,"example":"Two books.","audio":null},
+  {"id":"file","en":"File","ru":"файл","hint":"файл","group":"ui-menu","stage":2,"example":"File menu","audio":null},
+  {"id":"open","en":"Open","ru":"открыть","hint":"оупен","group":"ui-actions","stage":2,"example":"Open file","audio":null},
+  {"id":"save","en":"Save","ru":"сохранить","hint":"сэйв","group":"ui-actions","stage":2,"example":"Save file","audio":null},
+  {"id":"close","en":"Close","ru":"закрыть","hint":"клоуз","group":"ui-actions","stage":2,"example":"Close window","audio":null},
+  {"id":"delete","en":"Delete","ru":"удалить","hint":"дилит","group":"ui-actions","stage":2,"example":"Delete file","audio":null}
+]
